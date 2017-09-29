@@ -2,7 +2,7 @@
 
 this is a simple application to short url with users CMS
 
-#### All Technologies
+### All Technologies
 
 * HTML/CSS
 * JS/JQUERY
@@ -11,4 +11,4 @@ this is a simple application to short url with users CMS
 
 
 
-All Reight Resaved © 2018
+All Rights Reserved © 2018
